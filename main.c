@@ -1,8 +1,7 @@
 #include <stdio.h>
 
 int main() {
-  double d,m;
-  int y;
+  double d,m,y;
   scanf ("%d %d %d", &d,&m,&y);
   int hop_le=1;
   if (m<1||m>12){
@@ -13,7 +12,7 @@ int main() {
   }
     else{
       int max_ngay;
-      if (m==4||m==6||m==0||m==11){
+      if (m==4||m==6||m==9||m==11){
         max_ngay=30;
       }
       else if (m==2){
