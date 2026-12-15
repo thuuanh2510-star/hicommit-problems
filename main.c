@@ -1,9 +1,9 @@
 #include <stdio.h>
-
 int main() {
-  double gpa,min,abs;
+  double gpa,min;
+  int abs;
   printf ("ket qua hoc tap\n");
-  scanf ("%lf",&gpa,&min,&abs);
+  scanf ("%lf %lf %d",&gpa,&min,&abs);
   if (abs>3){
     printf ("FAIL_ATTENDANCE\n");
   }
