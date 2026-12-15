@@ -2,7 +2,6 @@
 int main() {
   double gpa,min;
   int abs;
-  printf ("ket qua hoc tap\n");
   scanf ("%lf %lf %d",&gpa,&min,&abs);
   if (abs>3){
     printf ("FAIL_ATTENDANCE\n");
