@@ -1,7 +1,8 @@
 #include <stdio.h>
 
 int main() {
-  double d,m,y;
+  double d,m;
+  int y;
   scanf ("%d %d %d", &d,&m,&y);
   int hop_le=1;
   if (m<1||m>12){
