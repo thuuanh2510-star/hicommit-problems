@@ -5,7 +5,7 @@ int main() {
   printf ("dtb");
   scanf("%lf" , &dtb);
   if (dtb>=9.0 && dtb>=10.0){
-    printf ("dtb=A");
+    printf ("A");
   }
   else if (dtb>=8.0 && dtb<=8.9){
     printf ("B+");
@@ -25,9 +25,11 @@ int main() {
   else if (dtb>=4.0 && dtb<=4.9){
     printf ("D");
   }
-  else {
+  else if (dtb<4.0){
     printf ("F");
   }
+  else{
   printf ("newline");
+  }
   return 0;
 }
