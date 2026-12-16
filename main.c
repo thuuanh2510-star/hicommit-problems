@@ -2,7 +2,7 @@
 
 int main() {
   double d,m,y;
-  scanf("%d %d %d",&d&m&y);
+  scanf("%d %d %d",&d,&m,&y);
   int hop_le=1;
   if(m<1||m>12){
     hop_le=0;
@@ -12,19 +12,25 @@ int main() {
   }
     else{
       int max_ngay;
+    }
       if(m==4||m==6||m==9||m==11){
         max_ngay=30;
       }
       else if(m==2){
         int nhuan;
-        if((y%400==0)||(y%4==0 && y%100!=0));
-          nhuan=1;
-        else 
-          nhuan=0;
-        if(nhuan)max_ngay=29;
-        else max_ngay=28;
       }
-      else{
+        if((y%400==0)||(y%4==0 && y%100!=0));{
+          nhuan=1;
+        }
+        else{ 
+          nhuan=0;
+      }
+        if((nhuan)max_ngay=29){
+        }
+        else{
+        max_ngay=28;
+      }
+        else{
         max_ngay=31;
       }
       if(d<1||d>max_ngay){
@@ -33,7 +39,9 @@ int main() {
     }
     if(hop_le)
       printf("VALID");
-  else
+    }
+    else{
       printf("INVALID");
+    }
   return 0;
 }
